@@ -384,7 +384,7 @@ const handleBackToMenu = () => {
       <div className="absolute top-[-20%] right-[-10%] w-[600px] h-[600px] rounded-full bg-blue-600/10 blur-[150px] pointer-events-none" />
       <div className="absolute bottom-[-20%] left-[-10%] w-[700px] h-[700px] rounded-full bg-purple-600/10 blur-[180px] pointer-events-none" />
 
-      <div className="w-full md:w-[420px] lg:w-[480px] shrink-0 bg-slate-900/80 backdrop-blur-2xl border-l border-white/5 p-6 flex flex-col z-20 shadow-[0_0_50px_rgba(0,0,0,0.5)] overflow-y-auto">
+      <div className="w-full md:w-[420px] lg:w-[480px] shrink-0 bg-slate-900 border-l border-white/5 p-6 flex flex-col z-20 shadow-[0_0_50px_rgba(0,0,0,0.5)] overflow-y-auto">
         
         <div className="flex justify-between items-center mb-6 pb-4 border-b border-white/10 shrink-0">
           <div className="flex items-center gap-3">

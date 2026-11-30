@@ -241,7 +241,7 @@ export default function SpotMatchGame({ onBackToMenu, selectedBank, session }) {
       <div className="absolute inset-0 bg-gradient-to-br from-[#1A1A2E] via-[#16213E] to-[#0F3460] opacity-80 pointer-events-none" />
 
       {/* פאנל שליטה */}
-      <div className="w-full md:w-[420px] lg:w-[480px] shrink-0 bg-slate-900/80 backdrop-blur-2xl border-l border-white/5 p-6 flex flex-col z-20 shadow-[0_0_50px_rgba(0,0,0,0.5)] overflow-y-auto">
+      <div className="w-full md:w-[420px] lg:w-[480px] shrink-0 bg-slate-900 border-l border-white/5 p-6 flex flex-col z-20 shadow-[0_0_50px_rgba(0,0,0,0.5)] overflow-y-auto">
         <div className="flex justify-between items-center mb-6 pb-4 border-b border-white/10 shrink-0">
           <div className="flex items-center gap-3">
             <div className="p-2 bg-gradient-to-br from-purple-500 to-pink-600 rounded-lg shadow-lg">

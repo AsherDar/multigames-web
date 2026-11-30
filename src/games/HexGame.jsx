@@ -439,7 +439,7 @@ export default function HexGame({ onBackToMenu, selectedBank, session }) {
       {/* =========================================================================
           פאנל שליטה ימני - מוגדר ברוחב קבוע
          ========================================================================= */}
-      <div className="w-full md:w-[420px] lg:w-[480px] shrink-0 bg-slate-900/80 backdrop-blur-2xl border-l border-white/5 p-6 flex flex-col z-20 shadow-[0_0_50px_rgba(0,0,0,0.5)] overflow-y-auto">
+      <div className="w-full md:w-[420px] lg:w-[480px] shrink-0 bg-slate-900 border-l border-white/5 p-6 flex flex-col z-20 shadow-[0_0_50px_rgba(0,0,0,0.5)] overflow-y-auto">
         
         {/* כותרת עליונה */}
         <div className="flex justify-between items-center mb-6 pb-4 border-b border-white/10 shrink-0">

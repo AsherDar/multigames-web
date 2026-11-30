@@ -327,7 +327,7 @@ const handleBackToMenu = () => {
     <div dir="rtl" className="h-screen w-full bg-[#001F3F] text-white font-sans flex flex-col md:flex-row overflow-hidden relative">
       <div className="absolute inset-0 bg-gradient-to-br from-[#001F3F] via-[#003366] to-[#00509E] opacity-50 pointer-events-none" />
 
-      <div className="w-full md:w-[420px] lg:w-[480px] shrink-0 bg-slate-900/80 backdrop-blur-2xl border-l border-white/5 p-6 flex flex-col z-20 shadow-[0_0_50px_rgba(0,0,0,0.5)] overflow-y-auto">
+      <div className="w-full md:w-[420px] lg:w-[480px] shrink-0 bg-slate-900 border-l border-white/5 p-6 flex flex-col z-20 shadow-[0_0_50px_rgba(0,0,0,0.5)] overflow-y-auto">
         <div className="flex justify-between items-center mb-6 pb-4 border-b border-white/10 shrink-0">
           <div className="flex items-center gap-3">
             <div className="p-2 bg-gradient-to-br from-cyan-500 to-blue-600 rounded-lg shadow-lg">
