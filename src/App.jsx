@@ -15,7 +15,6 @@ import ReversiGame from './games/ReversiGame';
 import UltimateTicTacToeGame from './games/UltimateTicTacToeGame';
 import SpotMatchGame from './games/SpotMatchGame';
 import BingoGame from './games/BingoGame';
-import ZmanimDashboard from './ZmanimDashboard';
 
 // ==========================================
 // רכיב כרטיסייה עבור מסך הפתיחה (העיצוב המקורי שלך)
@@ -71,14 +70,6 @@ export default function App() {
     return () => subscription.unsubscribe();
   }, []);
 
-  return (
-    <div>
-      {/* ... שאר הקוד שלך ... */}
-      
-      {/* הוספת לוח הזמנים לבדיקה: */}
-      <ZmanimDashboard />
-    </div>
-  );
   // 2. משיכת מאגרי השאלות מהענן
   useEffect(() => {
     const fetchTopics = async () => {
